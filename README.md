@@ -33,8 +33,8 @@
 
 <div align="center">
 
-<img src="assets/stats-card.svg?t=1798539822" />
-<img src="assets/langs-card.svg?t=1798539822" />
+<img src="assets/stats-card.svg?t=1798625713" />
+<img src="assets/langs-card.svg?t=1798625713" />
 
 </div>
 
@@ -42,6 +42,6 @@
 
 <div align="center">
 
-<img src="assets/calendar.svg?t=1798539822" width="100%" />
+<img src="assets/calendar.svg?t=1798625713" width="100%" />
 
 </div>
